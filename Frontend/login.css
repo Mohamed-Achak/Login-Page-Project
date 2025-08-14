@@ -1,0 +1,58 @@
+    
+    
+    
+    .para {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: x-large;
+        color: white;
+        
+    }
+    .info {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: large;
+        color: white;
+    }
+    .CA {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: small;
+        color: white;
+        cursor: pointer;
+    }
+    .CA:hover {
+        text-decoration: underline;
+    } 
+    
+    .Field {
+        width: 200px;
+        height: 30px;
+        border-width: 1px;
+        border-style: solid;
+        border-radius: 9px;
+        border-color: rgb(102, 100, 100);
+        background-color: transparent;
+        padding-left: 10px;
+        color: white;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .Login {
+        background-color: rgb(2, 120, 255);
+        color: white;
+        border: none;
+        height: 36px;
+        width: 74px;
+        border-radius: 18px;
+        font-weight: bold;
+        font-size: 15px;
+        cursor: pointer;
+        margin-left: 8px;
+        margin-top: 20px;
+        transition: box-shadow 0.15s;
+        
+    }
+
+    .Login:hover {
+        box-shadow:  5px 5px 10px rgba(0, 0, 0, 0.15);
+    }
+    .Login:active {
+        opacity: 0.7;
+    }
